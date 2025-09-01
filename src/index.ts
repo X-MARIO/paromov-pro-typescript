@@ -23,3 +23,7 @@ function sortByStringKey<T extends Record<string, any>>(objs: T[], key: OnlyStri
 }
 
 const sortedUsers = sortByStringKey(users, 'name');
+
+// 1. тип, assignable самому себе
+// 2. Литералы assignable общему типу
+// 3. Разные типы assignable друг другу по определённым правилам
